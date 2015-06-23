@@ -1,28 +1,16 @@
 using System;
-using System.Data;
-using System.Configuration;
-using System.Web;
-using System.Web.Security;
-using System.Web.UI;
-using System.Web.UI.WebControls;
-using System.Web.UI.WebControls.WebParts;
-using System.Web.UI.HtmlControls;
+using System.Activities.Expressions;
+using System.Collections.Generic;
 using System.IO;
+using System.Linq;
+using System.Web;
 
-public partial class _Default : System.Web.UI.Page 
+public partial class _Default : System.Web.UI.Page
 {
-    protected void Page_Load(object sender, EventArgs e)
-    {
-
-    }
     protected void Button1_Click(object sender, EventArgs e)
     {
-        lsLista.DataSource = (Directory.GetFiles(txEndereco.Text, "*.jp*g"));
-        lsLista.DataBind();
-    }
-    protected void lsLista_SelectedIndexChanged(object sender, EventArgs e)
-    {
-        imFoto.ImageUrl = lsLista.Text;
-        imFoto.DataBind();
+//        DataList1.DataSource = (Directory.GetFiles(Endereco.Text, "*.jp*g")
+//            .Select(f => "Image.aspx?p=" + HttpUtility.UrlEncode(f)));
+//        DataList1.DataBind();
     }
 }
